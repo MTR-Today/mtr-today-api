@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.88](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.87...v1.3.88) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @nestjs/swagger to v12.1.3 ([#1219](https://github.com/MTR-Today/mtr-today-api/issues/1219)) ([d1210e8](https://github.com/MTR-Today/mtr-today-api/commit/d1210e8ada8e30e26338b1740997fb33178c9a2d))
+* **deps:** update nest monorepo ([#1220](https://github.com/MTR-Today/mtr-today-api/issues/1220)) ([68adc3c](https://github.com/MTR-Today/mtr-today-api/commit/68adc3c7f58adbbce7124d6e69bc2c4a5e7afbd0))
+* **deps:** update nest-graphql monorepo to v14.2.2 ([#1222](https://github.com/MTR-Today/mtr-today-api/issues/1222)) ([8beaffd](https://github.com/MTR-Today/mtr-today-api/commit/8beaffd0796d6f092da05c283a4960bf8aca33e2))
+
 ## [1.3.87](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.86...v1.3.87) (2026-11-28)
 
 
