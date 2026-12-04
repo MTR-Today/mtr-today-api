@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.90](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.89...v1.3.90) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @apollo/server to v5.5.3 ([#1232](https://github.com/MTR-Today/mtr-today-api/issues/1232)) ([7185cbf](https://github.com/MTR-Today/mtr-today-api/commit/7185cbfc5e781ae423a9cdd3ce0d0ec847b19310))
+
 ## [1.3.89](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.88...v1.3.89) (2026-12-04)
 
 
