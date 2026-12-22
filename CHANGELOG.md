@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.95](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.94...v1.3.95) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @apollo/server to v6.0.1 ([#1257](https://github.com/MTR-Today/mtr-today-api/issues/1257)) ([5e47f7e](https://github.com/MTR-Today/mtr-today-api/commit/5e47f7eac21c1fbb1ac32a4af090e4320d4fed11))
+* **deps:** update nest monorepo to v12.7.2 ([#1251](https://github.com/MTR-Today/mtr-today-api/issues/1251)) ([b89d44d](https://github.com/MTR-Today/mtr-today-api/commit/b89d44defeafc5a69b3c51b49486e38ef0378c35))
+* **deps:** update nest monorepo to v12.7.3 ([#1258](https://github.com/MTR-Today/mtr-today-api/issues/1258)) ([a42089e](https://github.com/MTR-Today/mtr-today-api/commit/a42089e1ef3b1f2d71c4fa95a9238aeba0dce87a))
+
 ## [1.3.94](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.93...v1.3.94) (2026-12-19)
 
 
