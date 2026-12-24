@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.96](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.95...v1.3.96) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ramda to v0.33.0 ([#1260](https://github.com/MTR-Today/mtr-today-api/issues/1260)) ([4dec718](https://github.com/MTR-Today/mtr-today-api/commit/4dec718b93a7524b5c853e6d123140bb1fd52390))
+
 ## [1.3.95](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.94...v1.3.95) (2026-12-21)
 
 
