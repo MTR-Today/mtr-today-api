@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.97](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.96...v1.3.97) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update nest monorepo to v12.7.4 ([#1262](https://github.com/MTR-Today/mtr-today-api/issues/1262)) ([fe7f91f](https://github.com/MTR-Today/mtr-today-api/commit/fe7f91f8746ae237414384b37b5ead25a7404bfb))
+
 ## [1.3.96](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.95...v1.3.96) (2026-12-24)
 
 
