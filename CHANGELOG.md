@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.99](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.98...v1.3.99) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update nest-graphql monorepo to v14.3.2 ([#1271](https://github.com/MTR-Today/mtr-today-api/issues/1271)) ([9229e32](https://github.com/MTR-Today/mtr-today-api/commit/9229e32609ed71563f31724c94814eb2fbccbe87))
+
 ## [1.3.98](https://github.com/MTR-Today/mtr-today-api/compare/v1.3.97...v1.3.98) (2027-01-01)
 
 
